@@ -1,0 +1,29 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Главная{% endblock %}
+{% block content %}
+<section class="hero">
+  <span class="hero-badge">EcoTech Startup</span>
+  <h1>Сдавайте батарейки и получайте бонусы по QR-коду.</h1>
+  <p>EcoBox helps people recycle batteries and get rewards from partners.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="{% url 'core:containers' %}">Найти контейнер</a>
+    <a class="btn btn-secondary" href="{% url 'core:how_it_works' %}">Как это работает</a>
+  </div>
+</section>
+<section class="section-block">
+  <div class="section-head"><h2>Как это работает</h2><p>Три простых шага.</p></div>
+  <div class="card-grid grid-3">
+    <article class="card"><h3>1. Найдите EcoBox</h3><p>Выберите точку на карте контейнеров.</p></article>
+    <article class="card"><h3>2. Сдайте батарейки</h3><p>Опустите их в контейнер.</p></article>
+    <article class="card"><h3>3. Сканируйте QR</h3><p>Получите бонусы за эко-действия.</p></article>
+  </div>
+</section>
+<section class="cta-block">
+  <h2>EcoBox</h2>
+  <p>Экология + мотивация.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="{% url 'core:about' %}">Узнать больше</a>
+    <a class="btn btn-secondary" href="{% url 'core:partners' %}">Стать партнером</a>
+  </div>
+</section>
+{% endblock %}

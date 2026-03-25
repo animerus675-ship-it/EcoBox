@@ -1,0 +1,11 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Бонусы{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>Бонусы</h1><p>Rewards for recycling actions.</p></section>
+<div class="card-grid grid-3">
+  <article class="card"><h3>Скидки</h3><p>Партнерские предложения.</p></article>
+  <article class="card"><h3>Промокоды</h3><p>Бонусные коды от EcoBox.</p></article>
+  <article class="card"><h3>Акции</h3><p>Специальные городские программы.</p></article>
+</div>
+<div class="hero-actions"><a class="btn btn-primary" href="{% url 'core:how_it_works' %}">Как получить бонус?</a><a class="btn btn-secondary" href="{% url 'core:containers' %}">Найти контейнер</a></div>
+{% endblock %}

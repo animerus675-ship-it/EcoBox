@@ -1,0 +1,16 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Партнерам{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>Для партнеров</h1><p>Apply for EcoBox partnership.</p></section>
+<section class="form-shell">
+  <h2>Заявка на партнерство</h2>
+  <form method="post" novalidate class="stack">{% csrf_token %}
+    <div class="form-row"><label for="id_organization_name">Название организации</label>{{ form.organization_name }}</div>
+    <div class="form-row"><label for="id_contact_person">Контактное лицо</label>{{ form.contact_person }}</div>
+    <div class="form-row"><label for="id_email">Email</label>{{ form.email }}</div>
+    <div class="form-row"><label for="id_phone">Телефон</label>{{ form.phone }}</div>
+    <div class="form-row"><label for="id_message">Сообщение</label>{{ form.message }}</div>
+    <button type="submit" class="btn btn-primary">Отправить заявку</button>
+  </form>
+</section>
+{% endblock %}

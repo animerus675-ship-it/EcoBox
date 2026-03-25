@@ -1,0 +1,11 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Контейнер{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>{{ container.name }}</h1><p>Детали точки сбора.</p></section>
+<article class="card">
+  <p><strong>Адрес:</strong> {{ container.address }}</p>
+  <p><strong>Время работы:</strong> {{ container.hours }}</p>
+  <p>{{ container.description }}</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="{% url 'core:containers' %}">Назад к списку</a></div>
+</article>
+{% endblock %}

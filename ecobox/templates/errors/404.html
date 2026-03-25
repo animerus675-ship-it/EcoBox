@@ -1,0 +1,5 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | 404{% endblock %}
+{% block content %}
+<section class="status-card"><i class="fa-solid fa-triangle-exclamation status-icon"></i><h1>404 ? Страница не найдена</h1><p>Проверьте адрес или вернитесь на главную.</p><a class="btn btn-primary" href="{% url 'core:home' %}">Вернуться на главную</a></section>
+{% endblock %}

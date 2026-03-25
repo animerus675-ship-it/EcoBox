@@ -1,0 +1,13 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | FAQ{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>FAQ</h1><p>Частые вопросы о EcoBox.</p></section>
+<div class="faq-list">
+  {% for item in faq_items %}
+  <article class="faq-item">
+    <button type="button" class="faq-question" data-faq-toggle aria-expanded="false">{{ item.question }}<i class="fa-solid fa-chevron-down"></i></button>
+    <div class="faq-answer" hidden><p>{{ item.answer }}</p></div>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

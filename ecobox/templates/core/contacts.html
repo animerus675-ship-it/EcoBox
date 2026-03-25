@@ -1,0 +1,14 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Контакты{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>Контакты</h1><p>Напишите нам через форму.</p></section>
+<section class="form-shell">
+  <h2>Обратная связь</h2>
+  <form method="post" novalidate class="stack">{% csrf_token %}
+    <div class="form-row"><label for="id_name">Имя</label>{{ form.name }}</div>
+    <div class="form-row"><label for="id_email">Email</label>{{ form.email }}</div>
+    <div class="form-row"><label for="id_message">Сообщение</label>{{ form.message }}</div>
+    <button type="submit" class="btn btn-primary">Отправить</button>
+  </form>
+</section>
+{% endblock %}

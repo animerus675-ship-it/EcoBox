@@ -1,0 +1,11 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Как это работает{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>Как это работает</h1><p>Simple user flow.</p></section>
+<div class="card-grid grid-3">
+  <article class="card"><h3>Шаг 1</h3><p>Найдите точку.</p></article>
+  <article class="card"><h3>Шаг 2</h3><p>Сдайте батарейки.</p></article>
+  <article class="card"><h3>Шаг 3</h3><p>Сканируйте QR-код.</p></article>
+</div>
+<div class="hero-actions"><a class="btn btn-primary" href="{% url 'core:containers' %}">Найти контейнер</a></div>
+{% endblock %}

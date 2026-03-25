@@ -1,0 +1,5 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Успешно{% endblock %}
+{% block content %}
+<section class="status-card"><i class="fa-solid fa-circle-check status-icon"></i><h1>Успешно!</h1><p>Форма отправлена.</p><a class="btn btn-primary" href="{% url 'core:home' %}">Вернуться на главную</a></section>
+{% endblock %}

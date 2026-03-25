@@ -1,0 +1,16 @@
+{% extends "layout/base.html" %}
+{% block title %}EcoBox | Контейнеры{% endblock %}
+{% block content %}
+<section class="page-intro"><h1>Карта и адреса контейнеров</h1><p>Список точек EcoBox.</p></section>
+<div class="card-grid grid-3">
+{% for container in containers %}
+<article class="card">
+  <h3>{{ container.name }}</h3>
+  <p><strong>Адрес:</strong> {{ container.address }}</p>
+  <p><strong>Время работы:</strong> {{ container.hours }}</p>
+  <p>{{ container.description }}</p>
+  <a class="btn btn-secondary" href="{% url 'core:container_detail' container.slug %}">Подробнее</a>
+</article>
+{% endfor %}
+</div>
+{% endblock %}
